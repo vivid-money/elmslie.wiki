@@ -41,4 +41,4 @@ Each **Store** represents logic of work one feature or a screen. It dosn't handl
 Class, that combines all working parts into a **Store**. It initializes the starting screen state, sets the appropriate **Reducer** and **Actor**.
 
 Here's a diagram with all of these components when implementing a screen:
-![Screen scheme](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/555c43fb-3f74-46e1-9617-87a98247a036/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210118%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210118T135205Z&X-Amz-Expires=86400&X-Amz-Signature=cebd38eb5d25fde196398914d4f3d548d020ebacab8fc14a67aa2b2fd1b617e5&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![Screen scheme](https://user-images.githubusercontent.com/16104123/105693941-68119e80-5f11-11eb-931f-1fcb79c0dfa4.png)
