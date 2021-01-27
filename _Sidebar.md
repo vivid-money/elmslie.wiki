@@ -5,8 +5,8 @@
 - [Core contepts](https://github.com/vivid-money/elmslie/wiki/Core-concepts)
 - [Actor extensions](https://github.com/vivid-money/elmslie/wiki/Actor-extensions)
 - [Tips & tricks](https://github.com/vivid-money/elmslie/wiki/Tips-&-tricks)
-- [Logging and error reporting]()
-- [Error handling]()
+- [Logging and error reporting](https://github.com/vivid-money/elmslie/wiki/Logging-and-error-reporting)
+- [Error handling](https://github.com/vivid-money/elmslie/wiki/Error-handling)
 
 ## Android
 - [Base Fragment and Activity](https://github.com/vivid-money/elmslie/wiki/ElmFragment-and-ElmActivity)
