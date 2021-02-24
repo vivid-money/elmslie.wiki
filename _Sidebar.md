@@ -3,6 +3,7 @@
 
 ## Core
 - [Core contepts](https://github.com/vivid-money/elmslie/wiki/Core-concepts)
+- [Reducer DSL](https://github.com/vivid-money/elmslie/wiki/Reducer-DSL-(recommended))
 - [Actor extensions](https://github.com/vivid-money/elmslie/wiki/Actor-extensions)
 - [Tips & tricks](https://github.com/vivid-money/elmslie/wiki/Tips-&-tricks)
 - [Logging and error reporting](https://github.com/vivid-money/elmslie/wiki/Logging-and-error-reporting)
