@@ -23,3 +23,7 @@ allprojects {
 - Android - for android apps only, simplifies lifecycle handling  
 
 `implementation 'com.github.vivid-money.elmslie:elmslie-android:{latest-version}'`
+
+- RxJava 2 - compatibility module (more info in the wiki [article](https://github.com/vivid-money/elmslie/wiki/RxJava-2-vs-3))
+
+`implementation 'com.github.vivid-money.elmslie:elmslie-rxjava-2:{latest-version}'`  
