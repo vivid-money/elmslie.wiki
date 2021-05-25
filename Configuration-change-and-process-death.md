@@ -7,7 +7,7 @@ A more complicated case is when you need to restore the app from savedInstanceSt
 ```
   override fun createStore() = ElmStore(
     // NOTE: State is loaded from savedStateRegistry:
-    SomeState() ?: savedStateRegistry.consumeRestoredStateForKey("STATE")?.getSerializable("STATE") as SomeState?,
+    savedStateRegistry.consumeRestoredStateForKey("STATE")?.getSerializable("STATE") as SomeState? ?: SomeState(),
     SomeActor,
     SomeReducer
   }
