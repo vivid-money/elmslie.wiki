@@ -14,12 +14,10 @@ After this dependencies to Elmslie will be replaced with source code localed in 
 
 ## Publishing
 To publish the library:
-- open the [Actions](https://github.com/vivid-money/elmslie/actions) tab 
+- Open the [Actions](https://github.com/vivid-money/elmslie/actions) tab 
 - Select "Publish library release" workflow
 - Click "Run workflow"
 - Enter Github api token (it must have "repo" and "workflow" scopes)
 - Enter new library version
 - Click run
 - Wait until the action will complete successfully
-add `github.api.token` with github api token with `repo` scope to `local.properties`  
-Then run `./sh/release.sh $NEXT_LIBRARY_VERSION`
