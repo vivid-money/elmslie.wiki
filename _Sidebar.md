@@ -13,6 +13,9 @@
 - [Base Fragment and Activity](https://github.com/vivid-money/elmslie/wiki/ElmFragment-and-ElmActivity)
 - [Configuration change and process death](https://github.com/vivid-money/elmslie/wiki/Configuration-change-and-process-death)
 
+## Code generator plugin
+- [Installing](https://github.com/vivid-money/elmslie/wiki/Installing-code-generator-plugin)
+- [How to use](https://github.com/vivid-money/elmslie/wiki/Using-code-generator-plugin)
+
 ## Other
-- [Code generator for Android Studio](https://github.com/vivid-money/elmslie/wiki/Code-generation-plugin-for-Android-Studio)
 - [Development](https://github.com/vivid-money/elmslie/wiki/Development)
