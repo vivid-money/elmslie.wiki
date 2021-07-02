@@ -14,4 +14,5 @@
 - [Configuration change and process death](https://github.com/vivid-money/elmslie/wiki/Configuration-change-and-process-death)
 
 ## Other
+- [Code generator for Android Studio](https://github.com/vivid-money/elmslie/wiki/Code-generation-plugin-for-Android-Studio)
 - [Development](https://github.com/vivid-money/elmslie/wiki/Development)
