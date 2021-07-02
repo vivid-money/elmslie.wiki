@@ -1,3 +1,5 @@
+This plugin simplifies development by generating boilerplate for store implementation
+
 - Select the package where you want the sources to be generated
 <p><img src="https://user-images.githubusercontent.com/16104123/123735648-45145d80-d8a8-11eb-8cd6-4d73812c4f25.jpg" width="500"></p>
 
