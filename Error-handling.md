@@ -2,7 +2,7 @@
 
 - **Actor**
 
-If rx chain that represents a command execution result will emit onError it will be ignored and logged to **nonfatal** level. In case some error must be handled it should be mapped to an **Event**, for example, using **Observable.mapEvents**.
+If `Flow` that represents a command execution result will emit error it will be ignored and logged to **nonfatal** level. In case some error must be handled it should be mapped to an **Event**, for example, using **Flow.mapEvents**.
 
 - **Reducer#reduce**, **ElmDelegate#render**, **ElmDelegate#handleEffect**
 
