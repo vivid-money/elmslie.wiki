@@ -17,9 +17,9 @@ fun execute(command) = when (command) {
 }
 ```
 
-### Debounce + switchMap
+### Debounce + Switch
 
-To implement debounce and switch behavior inside **Actor** you can use `Flow.switch()` operator, which can accept optional delay.
+To implement debounce and switch behavior (like switchMap from RxJava) inside **Actor** you can use `Flow.switch()` operator, which can accept optional delay.
 
 Capabilities:
 
@@ -38,7 +38,7 @@ fun execute(command: SomeCommand) = when (command) {
 - Execute only one command of two type at each moment in time and cancel all the other onces.
 
 ```kotlin
-// Note: the same switcher key for both commands
+// Note: the same switch key for both commands
 private const val SWITCH_KEY = "SWITCH_KEY"
 
 fun execute(command: SomeCommand) = when (command) {
@@ -47,7 +47,7 @@ fun execute(command: SomeCommand) = when (command) {
 }
 ```
 
-- switchMap for two different commands
+- switch for two different commands
 
 ```kotlin
 private const val SWITCH_KEY_1 = "SWITCH_KEY_1"
