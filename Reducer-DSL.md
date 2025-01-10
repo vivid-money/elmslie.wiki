@@ -64,7 +64,7 @@ private fun Result.applyDiff() {
 
 ## Sample
 ```
-object BasicDslReducer : DslReducer<MyEvent, MyState, MyEffect, MyCommand>() {
+object BasicDslReducer : StateReducer<MyEvent, MyState, MyEffect, MyCommand>() {
 
     override fun Result.reduce(event: MyEvent) = when (event) {
         is MyEvent.One -> {
