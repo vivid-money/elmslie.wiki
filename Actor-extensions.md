@@ -29,11 +29,9 @@ Capabilities:
 private const val SWITCH_KEY = "SWITCH_KEY"
 
 fun execute(command: SomeCommand) = when (command) {
-  is Command -> flow { 
-    emit(repository.action())
-  }
-  .switch(SWITCH_KEY)
-  .mapEvents()
+  is Command -> flow { emit(repository.action()) }
+    .switch(SWITCH_KEY)
+    .mapEvents()
 }
 ```
 
@@ -56,15 +54,11 @@ private const val SWITCH_KEY_1 = "SWITCH_KEY_1"
 private const val SWITCH_KEY_2 = "SWITCH_KEY_2"
 
 fun execute(command: SomeCommand) = when (command) {
-  is FirstCommand -> flow { 
-    emit(repository.action())
-  }
-   .switch(SWITCH_KEY_1)
-   .mapEvents()
-  is SecondCommand -> flow { 
-    emit(repository.action())
-  }
-   .switch(SWITCH_KEY_2)
-   .mapEvents()
+  is FirstCommand -> flow { emit(repository.action()) }
+     .switch(SWITCH_KEY_1)
+     .mapEvents()
+  is SecondCommand -> flow { emit(repository.action()) }
+     .switch(SWITCH_KEY_2)
+     .mapEvents()
 }
 ```
