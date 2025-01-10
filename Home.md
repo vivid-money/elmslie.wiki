@@ -10,7 +10,7 @@ Library is distributed through JitPack
 ```
 allprojects {
  repositories {
-    maven { url "https://jitpack.io" }
+    mavenCentral()
  }
 }
 ```
@@ -18,12 +18,8 @@ allprojects {
 #### Add required modules:
 - Core - for pure kotlin ELM implementation
 
-`implementation 'com.github.vivid-money.elmslie:elmslie-core:{latest-version}'`
+`implementation 'money.vivid.elmslie:elmslie-core:{latest-version}'`
 
 - Android - for android apps only, simplifies lifecycle handling  
 
-`implementation 'com.github.vivid-money.elmslie:elmslie-android:{latest-version}'`
-
-- RxJava 2 - compatibility module (more info in the wiki [article](https://github.com/vivid-money/elmslie/wiki/RxJava-2-vs-3))
-
-`implementation 'com.github.vivid-money.elmslie:elmslie-rxjava-2:{latest-version}'`  
+`implementation 'money.vivid.elmslie:elmslie-android:{latest-version}'`
